@@ -22,14 +22,14 @@ export default function OurJourney() {
       id: 3,
       tag: "WHY I LOVE YOU",
       title: "Things I Love About You",
-      desc: "apanya??:v g bisa diungkapkan kalo ini mah, intinya gak bisa diem haha. pokoknya keluguan adek itu yang aku suka",
+      desc: "apanya??:v gk bisa diungkapkan kalo ini mah, intinya gak bisa diem haha. pokoknya keluguan adek itu yang itoo suka:v",
       icon: <Heart size={18} className="text-pink-400" />
     },
     {
       id: 4,
       tag: "TODAY",
       title: "A Special Birthday",
-      desc: "Pokoknya hapy birthday sayangku cinta, semoga adek sehat selalu ya, kejar tujuan adek",
+      desc: "Pokoknya happy birthday sayangku cinta, semoga adek sehat selalu ya, kejar tujuan adek",
       icon: <Gift size={18} className="text-pink-400" />
     }
   ];
