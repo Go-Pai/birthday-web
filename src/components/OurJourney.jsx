@@ -22,7 +22,7 @@ export default function OurJourney() {
       id: 3,
       tag: "WHY I LOVE YOU",
       title: "Things I Love About You",
-      desc: "apanya??:v gk bisa diungkapkan kalo ini mah, intinya gak bisa diem haha. pokoknya keluguan adek itu yang itoo suka:v",
+      desc: "Apa nyak??:v gk bisa diungkapkan kalo ini mah, intinya gk bisa diem adek tuh haha. Pokoknya keluguan adek itu yang itoo suka:v",
       icon: <Heart size={18} className="text-pink-400" />
     },
     {
