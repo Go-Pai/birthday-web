@@ -1,11 +1,52 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import PinLock from '../components/PinLock';
+import HeroGreeting from '../components/HeroGreeting';
+import EnvelopeLetter from '../components/EnvelopeLetter';
+import MagicVase from '../components/MagicVase';
+import PolaroidGallery from '../components/PolaroidGallery';
+import OurJourney from '../components/OurJourney';
+import MusicBox from '../components/MusicBox';
+import ClosingSection from '../components/ClosingSection';
+import '../styles/global.css';
 ---
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>untuk dek lita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-pink-200 min-h-screen overflow-hidden" style="font-family: 'Quicksand', sans-serif;">
+    <!-- Konten Utama Kamu Nanti -->
+    <main id="main-content" class="pb-20 flex flex-col gap-12 md:gap-24">
+       <HeroGreeting client:load />
+       <EnvelopeLetter client:load />
+       <MagicVase client:load />
+       <PolaroidGallery client:load />
+       <OurJourney client:load />
+       <MusicBox client:load />
+       <ClosingSection client:load />
+    </main>
 
-<Layout>
-	<Welcome />
-</Layout>
+    <!-- Komponen PinLock -->
+    <PinLock client:load />
+
+    <script>
+      document.addEventListener('pin-unlocked', () => {
+        const mainContent = document.getElementById('main-content');
+        if (mainContent) {
+          mainContent.style.display = 'block';
+          // Remove overflow-hidden from body so we can scroll later if needed
+          document.body.classList.remove('overflow-hidden');
+        }
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  #main-content { display: none; }
+</style>
