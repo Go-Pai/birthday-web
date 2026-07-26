@@ -8,28 +8,28 @@ export default function OurJourney() {
       id: 1,
       tag: "THE VERY BEGINNING",
       title: "Awal Cerita Kita",
-      desc: "[Siapa yak yang dulu di grup wo tiba tiba ada yang ngide giveaway pulsa?:V]",
+      desc: "Siapa yak yang dulu di grup wo tiba tiba ada yang ngide giveaway pulsa?:V",
       icon: <Sparkles size={18} className="text-pink-400" />
     },
     {
       id: 2,
       tag: "THE ROLLERCOASTER",
       title: "Drama Sebelum Jadian",
-      desc: "[Inget banget aku sedrama apa kemaren mau nembak kamu haha. sampe ada yang nangis wkwk. ily sayang]",
+      desc: "Inget banget aku sedrama apa kemaren mau nembak kamu haha. sampe ada yang nangis wkwk. ily sayang",
       icon: <MessageCircle size={18} className="text-pink-400" />
     },
     {
       id: 3,
       tag: "WHY I LOVE YOU",
       title: "Things I Love About You",
-      desc: "[Tulisin sifat-sifat lucunya, senyumnya, atau kesabarannya yang bikin kamu selalu bersyukur punya dia.]",
+      desc: "apanya??:v g bisa diungkapkan kalo ini mah, intinya gak bisa diem haha. pokoknya keluguan adek itu yang aku suka",
       icon: <Heart size={18} className="text-pink-400" />
     },
     {
       id: 4,
       tag: "TODAY",
       title: "A Special Birthday",
-      desc: "[Ucapan puncakmu. Harapan untuk umurnya yang baru dan janji kamu untuk selalu ada buat dia.]",
+      desc: "Pokoknya hapy birthday sayangku cinta, semoga adek sehat selalu ya, kejar tujuan adek",
       icon: <Gift size={18} className="text-pink-400" />
     }
   ];
